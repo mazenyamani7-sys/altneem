@@ -1,0 +1,25 @@
+/* ✅ يجب أن يأتي @import كأول سطر في الملف */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* إعدادات الصفحة العامة */
+body {
+  direction: rtl;
+  font-family: 'Tajawal', sans-serif;
+  background: #f7f9fb;
+  margin: 0;
+  padding: 0;
+}
+
+/* حركة كروت الـ POP */
+@keyframes pop {
+  0% { transform: scale(0.7); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-pop {
+  animation: pop 0.6s ease-in-out;
+}
